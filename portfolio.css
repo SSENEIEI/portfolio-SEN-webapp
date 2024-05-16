@@ -39,6 +39,7 @@ main {
     margin: 0;
     color: #d32f2f;
 }
+
 .profile-details h3 {
     margin-top: 10px;
     color: #000;
@@ -52,8 +53,11 @@ main {
 
 .project {
     margin-bottom: 1em;
+<<<<<<< HEAD
     padding: 1em;
     border-bottom: 1px solid #ddd;
+=======
+>>>>>>> 7ce8c18 (update project)
 }
 
 .project-details h3 {
@@ -62,7 +66,12 @@ main {
 }
 
 .project-images {
+<<<<<<< HEAD
     display: flex;
+=======
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+>>>>>>> 7ce8c18 (update project)
     gap: 1em;
     margin-top: 1em;
     overflow-x: auto;
@@ -70,7 +79,7 @@ main {
 }
 
 .project-images img {
-    width: 200px;
+    width: 100%;
     height: auto;
     border-radius: 10px;
     flex-shrink: 0;
