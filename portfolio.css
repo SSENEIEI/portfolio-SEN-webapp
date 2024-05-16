@@ -32,7 +32,7 @@ main {
     width: 150px;
     height: 150px;
     object-fit: cover;
-    margin-right: 2em;
+    margin-right: 1em;
 }
 
 .profile-details h2 {
@@ -43,7 +43,6 @@ main {
     margin-top: 10px;
     color: #000;
 }
-
 .projects {
     background-color: #fff;
     padding: 1em;
@@ -52,32 +51,29 @@ main {
 }
 
 .project {
-    display: flex;
     margin-bottom: 1em;
-}
-
-.project-image img {
-    width: 150px;
-    height: 100px;
-    object-fit: cover;
-    margin-right: 1em;
+    padding: 1em;
+    border-bottom: 1px solid #ddd;
 }
 
 .project-details h3 {
-    margin: 0;
+    margin: 0 0 0.5em 0;
     color: #1976d2;
 }
+
 .project-images {
     display: flex;
-    flex-wrap: wrap;
     gap: 1em;
     margin-top: 1em;
+    overflow-x: auto;
+    padding-bottom: 1em;
 }
 
 .project-images img {
     width: 200px;
     height: auto;
     border-radius: 10px;
+    flex-shrink: 0;
 }
 
 footer {
