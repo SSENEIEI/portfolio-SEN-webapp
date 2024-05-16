@@ -53,11 +53,6 @@ main {
 
 .project {
     margin-bottom: 1em;
-<<<<<<< HEAD
-    padding: 1em;
-    border-bottom: 1px solid #ddd;
-=======
->>>>>>> 7ce8c18 (update project)
 }
 
 .project-details h3 {
@@ -66,12 +61,8 @@ main {
 }
 
 .project-images {
-<<<<<<< HEAD
-    display: flex;
-=======
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
->>>>>>> 7ce8c18 (update project)
     gap: 1em;
     margin-top: 1em;
     overflow-x: auto;
